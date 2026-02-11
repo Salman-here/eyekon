@@ -1,0 +1,27 @@
+# IDE and Editor
+.kiro/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentation (development notes)
+*.md
+!README.md
+
+# Development folders
+audit-framework/
+
+# Subprojects (have their own repos)
+backend/
+contracts/
+eyekon-credential-hub/
+
+# Scripts
+*.sh
+
+# Misc
+.DS_Store
+*.log
+*.txt
