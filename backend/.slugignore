@@ -1,0 +1,10 @@
+*.md
+*.log
+test/
+coverage/
+.git/
+.github/
+*.test.ts
+*.spec.ts
+*.e2e-spec.ts
+node_modules/.cache/
