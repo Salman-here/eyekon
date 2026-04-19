@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "description": "Eyekon Platform - Backend Deployment",
   "scripts": {
-    "install": "cd backend && npm install",
-    "build": "cd backend && npm run build",
-    "start": "cd backend && npm run start:prod",
-    "heroku-postbuild": "cd backend && npm install && npm run build"
+    "build": "echo 'Build step'",
+    "start": "node backend/dist/main.js",
+    "heroku-postbuild": "npm install --prefix backend && npm run build --prefix backend"
   },
   "engines": {
-    "node": ">=18.0.0",
-    "npm": ">=9.0.0"
-  }
+    "node": "18.x"
+  },
+  "dependencies": {},
+  "devDependencies": {}
 }
