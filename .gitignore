@@ -14,7 +14,7 @@
 audit-framework/
 
 # Subprojects (have their own repos)
-backend/
+# backend/
 contracts/
 eyekon-credential-hub/
 
